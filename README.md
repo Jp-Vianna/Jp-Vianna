@@ -5,17 +5,15 @@ Atualmente sou estudante e estagiário focado em **DevOps** e infraestrutura.
 ### Sobre mim:
 - 🔭 Atualmente trabalhando com foco em **Cultura DevOps, Infraestrutura e Automação**.
 - 🌱 Aprofundando meus estudos em **Kubernetes, Helm e Docker**.
-- 💻 Também arrisco desenvolvimento web com **Java/Spring**, **JavaScript/Express**.
+- 💻 Também gosto de desenvolvimento web com **Java/Spring**, **JavaScript/Express**.
 - 🐧 Ambientes Unix
 
 ---
 
 ### Tecnologias e Ferramentas:
-
-**DevOps & Infraestrutura:**<br>
+[![Java](https://skillicons.dev/icons?i=java)](https://skillicons.dev)
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=Helm&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ---
